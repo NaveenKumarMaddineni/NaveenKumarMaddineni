@@ -1,18 +1,35 @@
-# 💫 About Me:
-a Data Engineer with 5+ years of experience building scalable data platforms and automation solutions.<br><br>I currently work on cloud-native data pipelines using Python, Airflow, PySpark, and Google Cloud Platform, where I design event-driven ETL workflows, custom Airflow operators, and large-scale data processing solutions.<br><br>I enjoy turning complex data problems into reliable, maintainable systems and strongly believe in clean code, observability, and automation.<br><br>Tech I work with:<br><br>🐍 Python, SQL<br><br>⚙️ Airflow, PySpark<br><br>☁️ GCP (BigQuery, DataProc, Pub/Sub, GCS)<br><br>📊 ETL, Event-driven pipelines, Data orchestration
+# Hi, I'm Naveen 👋
 
+**Data Engineer · 6 years · Google Cloud · Bengaluru**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/naveen-kumar-maddineni/) 
+I build data pipelines on Google Cloud: moving large amounts of data, cleaning it, and making it ready for analytics.
+I care about clean code, good monitoring, and automating anything I have to do twice.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-<!-- # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=NaveenKumarMaddineni&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=NaveenKumarMaddineni&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=NaveenKumarMaddineni&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Right now I'm also learning **AI agents, LLMs and RAG**, and building small projects to practise.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveen-kumar-maddineni/)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=NaveenKumarMaddineni&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ What I work with
+
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL |
+| Google Cloud | BigQuery, Dataproc, Pub/Sub, Cloud Storage, Cloud Composer |
+| Data engineering | PySpark, Apache Airflow, ETL / ELT, batch and event-driven pipelines |
+| Databases | BigQuery, Oracle |
+| Python libraries | Pandas, NumPy, Flask, SQLAlchemy |
+| AI (learning) | LangChain, Ollama, ChromaDB, Streamlit, RAG |
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+
+---
+
+## 📂 Projects
+
+| Project | What it is |
+|---|---|
+| [sql-pyspark-interview-practice](https://github.com/NaveenKumarMaddineni/sql-pyspark-interview-practice) | 225 SQL and PySpark interview questions, each solved in BigQuery, Oracle and Spark, with a script that checks all three give the same answer. |
+| [banking-rag-chatbot](https://github.com/NaveenKumarMaddineni/banking-rag-chatbot) | A chatbot that explains data tables and writes BigQuery SQL, using a local LLM (Ollama), ChromaDB and Streamlit. |
+| [GenAi-Projects](https://github.com/NaveenKumarMaddineni/GenAi-Projects) | Small generative AI projects: RAG chatbots, an assistant with memory and tools, built with LangChain and Groq. |
